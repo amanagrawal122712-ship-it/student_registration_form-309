@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+</body>
+<form action="GET">
+    <label for="temp">Student registration</label>
+    <br>
+    <label for="age">Name:</label>
+    <br>
+    <input type="text" Name="temp">
+    <br>
+    <label for="age">Email:</label>
+    <br>
+    <input type="text" Email="temp">
+    <br>
+    <label for="temp">Age:</label>
+    <br>
+    <input type="text" Age="temp">
+    <br>
+    <button class="Register">Register</button>
+
+</form>
+</body>
+
+</html>
